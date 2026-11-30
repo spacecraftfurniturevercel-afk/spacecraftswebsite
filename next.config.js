@@ -34,6 +34,7 @@ const legacyShopRedirects = [
   { source: '/refund_returns', destination: '/returns-policy', permanent: true },
   { source: '/best-furniture-in-chennai', destination: '/furniture-store-chennai', permanent: true },
   { source: '/shop', destination: '/products', permanent: true },
+  { source: '/product-category/:path*', destination: '/products', permanent: true },
   { source: '/shop/page/:n', destination: '/products', permanent: true },
   { source: '/product/:slug', destination: '/products/:slug', permanent: true },
   { source: '/products/jinli-sliding-study-desk', destination: '/products/jinli-sliding-study-desk-fw-4545', permanent: true },
