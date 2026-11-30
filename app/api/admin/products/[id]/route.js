@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 import { createSupabaseServerClient } from '../../../../../lib/supabaseClient'
 import { NextResponse } from 'next/server'
 import { PRODUCT_CATEGORY_EMBED_FULL } from '../../../../../lib/productCategoryQuery'

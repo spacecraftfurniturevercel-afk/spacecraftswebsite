@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 import { NextResponse } from 'next/server'
 import { getWalletBalance, getCourierList, getWarehouseList } from '../../../../lib/bigship'
 import { createSupabaseRouteHandlerClient } from '../../../../lib/supabaseClient'

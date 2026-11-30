@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 import { NextResponse } from 'next/server'
 import { createSupabaseRouteHandlerClient } from '../../../lib/supabaseClient'
 import { PRODUCT_CATEGORY_EMBED_NAME_SLUG } from '../../../lib/productCategoryQuery'

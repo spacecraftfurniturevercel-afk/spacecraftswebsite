@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 import { NextResponse } from 'next/server'
 import { razorpay } from '../../../../lib/razorpay'
 import { createSupabaseServerClient } from '../../../../lib/supabaseClient'

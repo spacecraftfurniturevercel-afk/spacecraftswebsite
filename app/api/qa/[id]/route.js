@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 import { createSupabaseServerClient } from '../../../../lib/supabaseClient'
 
 export async function GET(req, { params }) {
