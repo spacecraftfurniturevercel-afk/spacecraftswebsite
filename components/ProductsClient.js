@@ -209,6 +209,16 @@ export default function ProductsClient({
               : '200+ sofas, bunk beds, metal cots and dining — factory prices, pan-India delivery'}
             {totalCount > 0 && <span className="total-badge">{totalCount} items</span>}
           </motion.p>
+          {categoryPage?.relatedLinks?.length > 0 && (
+            <p className="page-related-links">
+              {categoryPage.relatedLinks.map((link, index) => (
+                <span key={link.href}>
+                  {index > 0 ? ' · ' : ''}
+                  <Link href={link.href}>{link.label}</Link>
+                </span>
+              ))}
+            </p>
+          )}
         </div>
       </div>
 
@@ -648,6 +658,16 @@ export default function ProductsClient({
           display: flex;
           align-items: center;
           gap: 10px;
+        }
+
+        .page-related-links {
+          font-size: 14px;
+          margin: 10px 0 0;
+        }
+
+        .page-related-links a {
+          color: #c45c26;
+          font-weight: 600;
         }
 
         .total-badge {

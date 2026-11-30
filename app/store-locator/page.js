@@ -196,6 +196,11 @@ export default function StoreLocator() {
             <li>Porur, OMR, Velachery and Tambaram (delivery available)</li>
           </ul>
           <p>
+            Try{' '}
+            <Link href="/products/category/space-saving-furniture">space saving furniture in Chennai</Link>
+            {' '}
+            on the Ambattur floor — sofa cum beds, bunks and custom sizes.
+            {' · '}
             Comparing the{' '}
             <Link href="/furniture-store-chennai">best furniture stores in Chennai</Link>
             {' '}

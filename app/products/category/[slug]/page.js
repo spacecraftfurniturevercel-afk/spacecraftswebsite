@@ -78,6 +78,9 @@ const categoryMeta = {
     ogImage: '/blogs/jf-9090-1.avif',
     keywords:
       'bunker bed, bunker beds, bunker cot, bunkar bed, bunk beds, bunk beds in Chennai, bunk beds near me, delta bunk bed, taman bunker cot, metal bunk bed',
+    relatedLinks: [
+      { href: '/products/category/space-saving-furniture', label: 'All space saving furniture' },
+    ],
   },
   'futon-beds': {
     title: 'Futon Beds in Chennai — Sofa-to-Bed Furniture',
@@ -113,6 +116,9 @@ const categoryMeta = {
       'Convertible sofa cum beds for small flats and guest use. Sit and fold them in our Ambattur showroom, or buy online.',
     keywords:
       'sofa cum bed chennai, sofa cum bed in chennai, sofa cum bed shop near me, sofa cum bed near me, rio sofa bed, sofa bed Chennai',
+    relatedLinks: [
+      { href: '/products/category/space-saving-furniture', label: 'All space saving furniture' },
+    ],
   },
   'wooden-beds': {
     title: 'Wooden Beds in Chennai — Solid Wood & Engineered Wood',
@@ -509,6 +515,7 @@ export default async function CategoryPage({ params, searchParams }) {
         name: categoryTitle,
         description: meta?.description || `Browse our collection of ${currentCategory.name}`,
         subtitle: meta?.subtitle,
+        relatedLinks: meta?.relatedLinks,
         isSubCategory: isSubCategory
       }}
       currentPage={currentPage}

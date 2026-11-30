@@ -215,6 +215,10 @@ export default async function Home() {
           Buying guides for furniture stores in Chennai, showroom visits, and space-saving ideas.
         </p>
         <p style={{ textAlign: 'center', marginBottom: 16, lineHeight: 1.7 }}>
+          <Link href="/products/category/space-saving-furniture">Space saving furniture in Chennai</Link>
+          {' · '}
+          <Link href="/blog/space-saving-furniture-1bhk-2bhk-chennai">1BHK and 2BHK space saving</Link>
+          {' · '}
           <Link href="/furniture-store-chennai">Best furniture stores in Chennai</Link>
           {' · '}
           <Link href="/blog/best-furniture-store-chennai-buying-guide">Best store buying guide</Link>

@@ -17,7 +17,9 @@ export default function AboutFurnitureSection() {
           Spacecrafts Furniture is a trusted <strong>furniture store in Chennai</strong> for thoughtfully designed, high-quality furniture. With an 8,000 sq. ft. showroom in <strong>Ambattur Industrial Estate</strong> and pan-India online delivery, we make it easy to find and buy the right piece — whether you visit us in person or shop from home.
         </p>
         <p className={styles.intro}>
-          We specialise in <strong>sofa cum beds</strong>, <strong>bunk beds</strong>, <strong>metal cots</strong>, <strong>space-saving furniture</strong>, dining sets, recliners, and more. Serving customers across Chennai — from Anna Nagar, Mogappair, and Padi to Ambattur, Avadi, Porur, OMR, Velachery and beyond — as well as pan-India delivery to your doorstep.
+          We specialise in <strong>sofa cum beds</strong>, <strong>bunk beds</strong>, <strong>metal cots</strong> and{' '}
+          <Link href="/products/category/space-saving-furniture">space-saving furniture</Link>
+          , dining sets, recliners, and more. Serving customers across Chennai — from Anna Nagar, Mogappair, and Padi to Ambattur, Avadi, Porur, OMR, Velachery and beyond — as well as pan-India delivery to your doorstep.
         </p>
         <p className={styles.intro}>
           Our showroom at <strong>{COMPANY.address.full}</strong> is open {COMPANY.hours}. Browse, test, and choose — then order online or in store with confidence. Call <strong>{COMPANY.phoneDisplay}</strong>. Full guide:{' '}
