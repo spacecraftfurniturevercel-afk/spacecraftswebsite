@@ -470,7 +470,7 @@ function buildProductData(row, { categoryId, brandId, tags, slug, isUpdate }) {
   return product
 }
 
-export const maxDuration = 300 // Allow up to 5 minutes for large imports
+export const maxDuration = 60 // Hobby plan max; Pro allows up to 300
 
 export async function POST(req) {
   const formData = await req.formData()
