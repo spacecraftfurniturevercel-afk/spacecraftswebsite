@@ -126,9 +126,14 @@ const categoryMeta = {
     h1: 'Wooden Beds'
   },
   'foldable-chairs': {
-    title: 'Foldable Chairs',
-    description: 'Shop foldable chairs — portable folding chairs for home, office & outdoor. Lightweight, sturdy & easy to store. Best prices.',
-    h1: 'Foldable Chairs'
+    title: 'Foldable Chair for Study | Folding Study Chairs',
+    description:
+      'Foldable chair for study and compact folding chairs. Zhang and other study chairs that fold for small rooms. Try in Ambattur, Chennai or order pan-India.',
+    h1: 'Foldable Chairs & Foldable Study Chairs',
+    relatedLinks: [
+      { href: '/products/zhang-foldable-study-chair', label: 'Zhang foldable study chair' },
+      { href: '/products/category/space-saving-furniture', label: 'Space saving furniture' },
+    ],
   },
   'lazy-chairs': {
     title: 'Lazy Chairs',
