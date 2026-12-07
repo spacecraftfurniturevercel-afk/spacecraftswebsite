@@ -304,15 +304,22 @@ const categoryMeta = {
     h1: 'Wardrobe & Racks'
   },
   'space-saving-furniture': {
-    title: 'Space Saving Furniture in Chennai | Ambattur Factory',
+    title: 'Space Saving Furniture Chennai | 1BHK & 2BHK',
     description:
-      'Space saving furniture in Chennai — sofa cum beds, bunks, folding cots. Custom sizes for 1BHK and 2BHK. Made in Ambattur, try on the floor, or order pan-India.',
+      'Space saving furniture in Chennai for 1BHK and 2BHK — sofa cum beds, bunker beds, folding cots. Factory in Ambattur. Try on the floor or order pan-India.',
     h1: 'Space Saving Furniture in Chennai — Made in Ambattur',
     subtitle:
       'Factory-direct sofa cum beds, bunker beds, folding cots and compact dining. Custom sizes for 1BHK and 2BHK. Showroom in Ambattur Industrial Estate; delivery across India.',
     ogImage: '/blogs/nov/ss-1bhk-hero.jpg',
     keywords:
-      'space saving furniture in Chennai, space saving furniture Chennai, space saving furniture near me, space saver furniture, sofa cum bed Chennai, bunk beds Chennai, folding furniture Ambattur, factory direct',
+      'space saving furniture Chennai, space saving furniture in Chennai, space saving furniture near me, space saver furniture, sofa cum bed Chennai, bunk beds Chennai, folding furniture Ambattur, factory direct',
+    relatedLinks: [
+      { href: '/products/category/sofa-cum-beds', label: 'Sofa cum beds' },
+      { href: '/products/category/bunk-beds', label: 'Bunker beds & bunks' },
+      { href: '/products/category/folding-beds', label: 'Folding cots' },
+      { href: '/blog/space-saving-furniture-1bhk-2bhk-chennai', label: '1BHK and 2BHK guide' },
+      { href: '/store-locator', label: 'Ambattur showroom' },
+    ],
   },
 }
 

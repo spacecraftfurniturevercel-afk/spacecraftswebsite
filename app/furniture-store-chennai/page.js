@@ -207,7 +207,11 @@ export default function FurnitureStoreChennaiPage() {
               Try before you buy — sofas, recliners and bunk beds on the floor
             </li>
             <li className={styles.bulletItem}>
-              Specialist space-saving range for 1BHK / 2BHK homes
+              Specialist{' '}
+              <Link href="/products/category/space-saving-furniture" className={styles.inlineLink}>
+                space saving furniture in Chennai
+              </Link>{' '}
+              for 1BHK / 2BHK homes
             </li>
             <li className={styles.bulletItem}>
               Manufacturer-backed quality from our Ambattur facility
