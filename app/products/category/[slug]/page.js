@@ -69,10 +69,10 @@ const SUB_CATEGORIES = [
 // SEO-friendly category descriptions
 const categoryMeta = {
   'bunk-beds': {
-    title: 'Bunker Cot & Bunk Bed in Chennai | Ambattur Factory',
+    title: 'Bunker Bed & Bunker Cot in Chennai | From ₹16,999',
     description:
-      'Bunker bed, bunker cot and bunk beds from ₹16,999. Metal space-saving frames with rails for kids, hostels and adults. Made in Ambattur, sold direct. Try Delta and Taman in Chennai.',
-    h1: 'Bunker Cots, Bunker Beds & Bunk Beds in Chennai',
+      'Bunker bed and bunker cot from ₹16,999. Metal bunk beds with rails for kids, hostels and adults. Space-saving. Try in Ambattur, Chennai or order pan-India.',
+    h1: 'Bunker Beds, Bunker Cots & Bunk Beds in Chennai',
     subtitle:
       'Factory-direct metal bunk / bunker beds from Ambattur Industrial Estate. Check rails and height on the floor, or order pan-India.',
     ogImage: '/blogs/jf-9090-1.avif',
