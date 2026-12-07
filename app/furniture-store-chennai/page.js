@@ -7,19 +7,19 @@ const SITE = COMPANY.url
 
 export const metadata = {
   title: {
-    absolute: 'Best Furniture Stores in Chennai | Try Before You Buy',
+    absolute: 'Furniture Store in Chennai | Ambattur Factory, Open 7 Days',
   },
   description:
-    'Best furniture stores in Chennai: visit Spacecrafts Ambattur — 8,000 sq. ft. Open Mon–Fri 9:30 AM–9:30 PM, Sat–Sun 10 AM–10 PM. Try sofas, bunk beds and sofa cum beds. Factory prices.',
+    'Furniture store in Chennai at Ambattur — 8,000 sq. ft. factory showroom. Open 7 days. Try sofa cum beds, bunker beds and space-saving furniture before you buy.',
   keywords:
     'best furniture stores in Chennai, best furniture store Chennai, furniture stores in Chennai, furniture store Chennai, furniture shop Chennai, furniture showroom Chennai, Ambattur furniture store, sofa store Chennai, bunk beds Chennai, Spacecrafts Furniture',
   alternates: {
     canonical: `${SITE}/furniture-store-chennai`,
   },
   openGraph: {
-    title: 'Best Furniture Stores in Chennai | Try Before You Buy',
+    title: 'Furniture Store in Chennai | Ambattur Factory, Open 7 Days',
     description:
-      '8,000 sq. ft. Ambattur showroom. Open 7 days. Try sofas, bunk beds and sofa cum beds before you buy.',
+      '8,000 sq. ft. Ambattur factory showroom. Open 7 days. Try sofa cum beds, bunker beds and space-saving furniture.',
     url: `${SITE}/furniture-store-chennai`,
     type: 'website',
     images: [
