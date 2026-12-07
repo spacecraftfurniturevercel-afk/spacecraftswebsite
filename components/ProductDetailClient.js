@@ -13,6 +13,7 @@ import { authenticatedFetch } from '../lib/authenticatedFetch'
 import { trackProductView } from '../lib/useProductViewTracker'
 import { useAuth } from '../app/providers/AuthProvider'
 import ProductOfferRow from './ProductOfferRow'
+import { trackClickToWhatsapp, trackGenerateLead } from '../lib/gtagClient'
 
 export default function ProductDetailClient({ 
   product, 
@@ -4118,6 +4119,7 @@ export default function ProductDetailClient({
                     })
                     const data = await res.json()
                     if (res.ok) {
+                      trackGenerateLead('product_enquiry')
                       setEnquiryResult({ success: true })
                       setEnquiryForm({ name: '', email: '', phone: '', message: '' })
                     } else {
@@ -4183,6 +4185,7 @@ export default function ProductDetailClient({
                           `*Email:* ${enquiryForm.email || 'Not provided'}`,
                           `*Message:* ${enquiryForm.message || 'Please contact me about this product'}`,
                         ].join('\n')
+                        trackClickToWhatsapp()
                         window.open(`https://wa.me/919840222779?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer')
                       }}
                     >

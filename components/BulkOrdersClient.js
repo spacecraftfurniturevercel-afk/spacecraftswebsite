@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { trackClickToWhatsapp, trackGenerateLead } from '../lib/gtagClient'
 
 export default function BulkOrdersClient() {
   const [form, setForm] = useState({
@@ -38,6 +39,7 @@ export default function BulkOrdersClient() {
       `Requirements: ${form.message || '—'}`,
     ]
     const text = encodeURIComponent(lines.join('\n'))
+    trackClickToWhatsapp()
     window.open(`https://wa.me/919003003733?text=${text}`, '_blank', 'noopener,noreferrer')
   }
 
@@ -57,6 +59,7 @@ export default function BulkOrdersClient() {
       })
       const data = await res.json()
       if (res.ok) {
+        trackGenerateLead('bulk_order_form')
         setResult({ success: true })
         setForm({ name: '', email: '', phone: '', company_name: '', gst_number: '', quantity: '', product_type: '', message: '' })
       } else {
