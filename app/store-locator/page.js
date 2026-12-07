@@ -7,19 +7,19 @@ const PAGE_URL = `${SITE}/store-locator`
 
 export const metadata = {
   title: {
-    absolute: 'Furniture Shop Ambattur | Map, Hours, Space-Saving Showroom',
+    absolute: 'Furniture Shop in Ambattur | Open 7 Days, Map & Hours',
   },
   description:
-    'Furniture shop in Ambattur, Chennai — Spacecrafts factory-showroom. Map, hours and directions. Space-saving sofa cum beds, bunker beds, custom sizes. Open 7 days. Try before you buy.',
+    'Furniture shop in Ambattur Industrial Estate — map, hours and directions. Open Mon–Fri 9:30 AM–9:30 PM, Sat–Sun 10 AM–10 PM. Try space-saving furniture before you buy.',
   keywords:
     'furniture shop Ambattur, furniture shop in ambattur, ambattur furniture shop, furniture shop near me, furniture store near me, furniture showroom Chennai, space saving furniture Ambattur',
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: 'Furniture Shop Ambattur | Map, Hours, Space-Saving Showroom',
+    title: 'Furniture Shop in Ambattur | Open 7 Days, Map & Hours',
     description:
-      'Map and hours for Spacecrafts - Ambattur. Space-saving furniture factory in Ambattur Industrial Estate. Open 7 days.',
+      'Map and hours for Spacecrafts - Ambattur. Open 7 days. Space-saving furniture in Ambattur Industrial Estate.',
     url: PAGE_URL,
     type: 'website',
     images: [
