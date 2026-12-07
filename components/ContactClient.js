@@ -205,7 +205,11 @@ export default function ContactClient() {
 
               <div className={styles.infoCard}>
                 <h4>Business Hours</h4>
-                <p><strong>Monday - Saturday:</strong> 10:00 AM - 8:00 PM<br /><strong>Sunday:</strong> 11:00 AM - 6:00 PM</p>
+                <p>
+                  <strong>Monday – Friday:</strong> {COMPANY.hoursWeekday}
+                  <br />
+                  <strong>Saturday – Sunday:</strong> {COMPANY.hoursWeekend}
+                </p>
               </div>
 
 
@@ -242,7 +246,10 @@ export default function ContactClient() {
           <div className={styles.faqGrid}>
             <div className={styles.faqItem}>
               <h4>What are your business hours?</h4>
-              <p>We're open Monday to Saturday from 10:00 AM to 8:00 PM, and Sunday from 11:00 AM to 6:00 PM. We're closed on national holidays.</p>
+              <p>
+                We are open {COMPANY.hours}. Closed on national holidays. Same hours as Google Business Profile
+                (Spacecrafts - Ambattur).
+              </p>
             </div>
             <div className={styles.faqItem}>
               <h4>Do you offer custom furniture solutions?</h4>
