@@ -98,9 +98,14 @@ const categoryMeta = {
     h1: 'Folding Beds'
   },
   'metal-cots': {
-    title: 'Steel Cots & Metal Cots | Factory Price',
-    description: 'Buy steel cots and metal cots in Chennai — heavy-gauge frames for humid homes. Factory prices, 12-month warranty. Try in Ambattur or order online with pan-India delivery.',
-    h1: 'Steel Cots & Metal Cots in Chennai'
+    title: 'Steel Cots in Chennai | Metal Cots Factory Price',
+    description:
+      'Steel cots and metal cots in Chennai for humid homes. Heavy-gauge frames, factory price, 12-month warranty. Try in Ambattur or order pan-India.',
+    h1: 'Steel Cots & Metal Cots in Chennai',
+    relatedLinks: [
+      { href: '/blog/steel-cot-vs-wooden-bed-which-is-better-india', label: 'Steel cot vs wooden bed' },
+      { href: '/products/category/wooden-beds', label: 'Wooden beds' },
+    ],
   },
   'recliner-folding-beds': {
     title: 'Recliner Folding Beds',
