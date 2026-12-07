@@ -37,7 +37,6 @@ const legacyShopRedirects = [
   { source: '/product-category/:path*', destination: '/products', permanent: true },
   { source: '/shop/page/:n', destination: '/products', permanent: true },
   { source: '/product/:slug', destination: '/products/:slug', permanent: true },
-  { source: '/product/:slug/', destination: '/products/:slug', permanent: true },
   { source: '/products/jinli-sliding-study-desk', destination: '/products/jinli-sliding-study-desk-fw-4545', permanent: true },
   { source: '/products/apollo-folding-cot-4-feet', destination: '/products/apollo-folding-cot-4-feet-jf-5210-4f', permanent: true },
   { source: '/products/lombard-space-saving-table', destination: '/products/lombard-pull-out-table', permanent: true },
@@ -307,8 +306,7 @@ const nextConfig = {
       ...gscSoft404ProductRedirects,
       ...gscSoft404CategoryAliases,
     ]
-    ]
-  }
+  },
 }
 
 // Bundle analyzer (optional)
