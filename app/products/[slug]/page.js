@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   const { slug } = params
   try {
     const meta = await getCachedProductMeta(slug)
-    if (!meta?.product) return { title: 'Product not found' }
+    if (!meta?.product) notFound()
 
     const { product, imageUrl } = meta
     const seo = resolveProductPageSeo(slug, product)

@@ -37,6 +37,7 @@ const legacyShopRedirects = [
   { source: '/product-category/:path*', destination: '/products', permanent: true },
   { source: '/shop/page/:n', destination: '/products', permanent: true },
   { source: '/product/:slug', destination: '/products/:slug', permanent: true },
+  { source: '/product/:slug/', destination: '/products/:slug', permanent: true },
   { source: '/products/jinli-sliding-study-desk', destination: '/products/jinli-sliding-study-desk-fw-4545', permanent: true },
   { source: '/products/apollo-folding-cot-4-feet', destination: '/products/apollo-folding-cot-4-feet-jf-5210-4f', permanent: true },
   { source: '/products/lombard-space-saving-table', destination: '/products/lombard-pull-out-table', permanent: true },
@@ -77,6 +78,81 @@ const legacyShopRedirects = [
   { source: '/shop/sofasets/diwans', destination: '/products/category/sofa-sets', permanent: true },
   { source: '/shop/:cat/:sub/:slug', destination: '/products/:slug', permanent: true },
   { source: '/shop/:cat/:slug', destination: '/products/:slug', permanent: true },
+]
+
+/** GSC Soft 404: missing SKUs (old slugs) → live category. */
+const gscSoft404ProductRedirects = [
+  ['derby-steel-cot', '/products/category/metal-cots'],
+  ['terrace-book-self', '/products/category/book-racks'],
+  ['keyes-recliner-sofa', '/products/category/sofa-sets'],
+  ['verdi-sofa', '/products/category/sofa-sets'],
+  ['shibuya-gilli-dining-with-chairs', '/products/category/dining-sets'],
+  ['windsor-dining-with-chairs', '/products/category/dining-sets'],
+  ['mineral-recliner-sofa', '/products/category/sofa-sets'],
+  ['cutler-wardrobe', '/products/category/wardrobes'],
+  ['exeter-triple-rack-book-self', '/products/category/book-racks'],
+  ['wooden-leg-futon', '/products/category/sofa-cum-beds'],
+  ['ballard-sofa', '/products/category/sofa-sets'],
+  ['cedar-slope-dining-with-chairs', '/products/category/dining-sets'],
+  ['mendocino-corner-sofa', '/products/category/sofa-sets'],
+  ['sovetskaya-book-self', '/products/category/book-racks'],
+  ['ivanhoe-dining-with-chairs', '/products/category/dining-sets'],
+  ['lindcove-dining-with-chairs', '/products/category/dining-sets'],
+  ['weaverville-dining-with-chairs', '/products/category/dining-sets'],
+  ['glasgow-triple-door-book-self', '/products/category/book-racks'],
+  ['vale-book-self', '/products/category/book-racks'],
+  ['oslo-foldable-dining-table', '/products/category/foldable-tables'],
+  ['jupiter-bunk-cum-futon-cot', '/products/category/bunk-beds'],
+  ['olivehurst-shoe-rack', '/products/category/shoe-racks'],
+  ['richgrove-wooden-dining', '/products/category/dining-sets'],
+  ['bradford-steel-cot', '/products/category/metal-cots'],
+  ['brick-wooden-cot', '/products/category/wooden-beds'],
+  ['sigma-convertable-bunk-bed', '/products/category/bunk-beds'],
+  ['quay-book-self', '/products/category/book-racks'],
+  ['joaquin-office-chair', '/products/category/office-chairs'],
+  ['matheny-dining-with-chairs', '/products/category/dining-sets'],
+  ['moorpark-study-office-table', '/products/category/study-tables'],
+  ['somis-study-office-table', '/products/category/study-tables'],
+  ['proberta-recliner-sofa', '/products/category/sofa-sets'],
+  ['harajuku-corner-sofa', '/products/category/sofa-sets'],
+  ['woodland-shoe-rack', '/products/category/shoe-racks'],
+  ['rio-sofa-cum-bed-grey', '/products/category/sofa-cum-beds'],
+  ['edinburgh-book-self', '/products/category/book-racks'],
+  ['clara-office-chair', '/products/category/office-chairs'],
+  ['rio-sofa-cum-bed-brown', '/products/category/sofa-cum-beds'],
+  ['chelmsford-steel-cot-single', '/products/category/metal-cots'],
+  ['solvang-sofa', '/products/category/sofa-sets'],
+  ['madison-shoe-rack', '/products/category/shoe-racks'],
+  ['alya-laptop-table-height-adjustable', '/products/category/study-tables'],
+  ['polaris-dining-table-4-seater', '/products/category/dining-sets'],
+  ['patterson-recliner-sofa', '/products/category/sofa-sets'],
+  ['mira-steel-cot', '/products/category/metal-cots'],
+  ['study-bunker-bed', '/products/category/bunk-beds'],
+  ['bristol-bunker-cot', '/products/category/bunk-beds'],
+  ['valley-steel-cot', '/products/category/metal-cots'],
+  ['bystrom-recliner-sofa', '/products/category/sofa-sets'],
+  ['trident-corner-sofa', '/products/category/sofa-sets'],
+  ['marysville-office-chair', '/products/category/office-chairs'],
+  ['simi-valley-accessories', '/products'],
+  ['ridge-book-self', '/products/category/book-racks'],
+].map(([slug, destination]) => ({
+  source: `/products/${slug}`,
+  destination,
+  permanent: true,
+}))
+
+/** Duplicate / empty tag URLs Google treated as Soft 404. */
+const gscSoft404CategoryAliases = [
+  { source: '/products/category/sofa-beds', destination: '/products/category/sofa-cum-beds', permanent: true },
+  { source: '/products/category/study-office-tables', destination: '/products/category/study-tables', permanent: true },
+  { source: '/products/category/3-1-1-sofas', destination: '/products/category/sofa-sets', permanent: true },
+  { source: '/products/category/book-shelves', destination: '/products/category/book-racks', permanent: true },
+  { source: '/products/category/pooja-racks', destination: '/products/category/wardrobe-racks', permanent: true },
+  { source: '/products/category/mattress', destination: '/products', permanent: true },
+  { source: '/products/category/folding-dinings', destination: '/products/category/dining-sets', permanent: true },
+  { source: '/products/category/futon-beds', destination: '/products/category/sofa-cum-beds', permanent: true },
+  { source: '/products/category/diwan-cum-beds', destination: '/products/category/sofa-cum-beds', permanent: true },
+  { source: '/products/category/cushion-sofas', destination: '/products/category/sofa-sets', permanent: true },
 ]
 
 /** @type {import('next').NextConfig} */
@@ -222,7 +298,15 @@ const nextConfig = {
         source: '/products/taman-bunker-cot',
         destination: '/products/category/bunk-beds',
         permanent: true
-      }
+      },
+      {
+        source: '/products/cosmo-sofa-cum-bed-double',
+        destination: '/products/cosmo-sofa-cum-bed-double-jf-1155d',
+        permanent: true
+      },
+      ...gscSoft404ProductRedirects,
+      ...gscSoft404CategoryAliases,
+    ]
     ]
   }
 }

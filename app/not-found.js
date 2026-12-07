@@ -1,67 +1,36 @@
-"use client"
-import { useEffect, useState } from 'react'
-import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 
 export default function NotFound() {
-  const router = useRouter()
-  const [countdown, setCountdown] = useState(3)
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCountdown((prev) => {
-        if (prev <= 1) {
-          clearInterval(timer)
-          return 0
-        }
-        return prev - 1
-      })
-    }, 1000)
-
-    const redirect = setTimeout(() => {
-      router.replace('/')
-    }, 3000)
-
-    return () => {
-      clearInterval(timer)
-      clearTimeout(redirect)
-    }
-  }, [router])
-
   return (
-    <div style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      minHeight: '60vh',
-      textAlign: 'center',
-      padding: '2rem',
-      fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-    }}>
-      <h1 style={{ fontSize: '4rem', fontWeight: 800, color: '#222', margin: 0 }}>404</h1>
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        minHeight: '60vh',
+        textAlign: 'center',
+        padding: '2rem',
+      }}
+    >
+      <h1 style={{ fontSize: '3rem', fontWeight: 800, color: '#222', margin: 0 }}>404</h1>
       <p style={{ fontSize: '1.125rem', color: '#555', marginTop: '0.75rem' }}>
         This page could not be found.
       </p>
-      <p style={{ fontSize: '0.95rem', color: '#888', marginTop: '0.5rem' }}>
-        Redirecting to homepage in <strong style={{ color: '#e67e22' }}>{countdown}</strong> second{countdown !== 1 ? 's' : ''}...
+      <p style={{ fontSize: '0.95rem', color: '#666', marginTop: '0.5rem', maxWidth: '28rem' }}>
+        The product or page may have moved. Try the showroom catalogue instead.
       </p>
-      <Link
-        href="/"
-        style={{
-          marginTop: '1.5rem',
-          padding: '0.6rem 1.5rem',
-          background: '#222',
-          color: '#fff',
-          borderRadius: '6px',
-          textDecoration: 'none',
-          fontWeight: 600,
-          fontSize: '0.875rem',
-          transition: 'background 0.2s'
-        }}
-      >
-        Go to Homepage
-      </Link>
+      <p style={{ marginTop: '1.5rem', fontSize: '0.95rem', lineHeight: 1.8 }}>
+        <Link href="/products">All products</Link>
+        {' · '}
+        <Link href="/products/category/space-saving-furniture">Space saving furniture</Link>
+        {' · '}
+        <Link href="/products/category/bunk-beds">Bunker beds</Link>
+        {' · '}
+        <Link href="/products/category/sofa-cum-beds">Sofa cum beds</Link>
+        {' · '}
+        <Link href="/store-locator">Ambattur showroom</Link>
+      </p>
     </div>
   )
 }
