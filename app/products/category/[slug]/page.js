@@ -108,9 +108,9 @@ const categoryMeta = {
     h1: 'Recliner Folding Beds'
   },
   'sofa-cum-beds': {
-    title: 'Sofa Cum Bed in Chennai | From ₹18,999',
+    title: 'Sofa Cum Bed in Chennai | With & Without Storage',
     description:
-      'Sofa cum bed in Chennai from ₹18,999. Fold-flat sofa beds including Rio — with and without storage. Try them in Ambattur or order online with pan-India delivery.',
+      'Sofa cum bed in Chennai from ₹18,999, with or without storage. Space-saving sofa beds for 1BHK and guests. Try in Ambattur or order pan-India.',
     h1: 'Sofa Cum Beds in Chennai',
     subtitle:
       'Convertible sofa cum beds for small flats and guest use. Sit and fold them in our Ambattur showroom, or buy online.',
