@@ -183,7 +183,11 @@ const categoryMeta = {
   'folding-dinings': {
     title: 'Folding Dining Sets in Chennai — Space-Saving Dining Tables',
     description: 'Buy folding dining sets in Chennai. Space-saving foldable dining tables and chairs for small apartments and kitchens. Visit Ambattur showroom or order online.',
-    h1: 'Folding Dining Sets'
+    h1: 'Folding Dining Sets',
+    relatedLinks: [
+      { href: '/blog/foldable-dining-table-small-hall-chennai', label: 'Foldable dining in a small hall' },
+      { href: '/products/category/space-saving-furniture', label: 'All space saving furniture' },
+    ],
   },
   'shoe-racks': {
     title: 'Shoe Racks — Metal & Wooden Shoe Organisers',
@@ -233,7 +237,10 @@ const categoryMeta = {
   'foldable-tables': {
     title: 'Foldable Tables',
     description: 'Shop foldable tables — portable folding tables for study, dining & multipurpose use. Space-saving & easy to store.',
-    h1: 'Foldable Tables'
+    h1: 'Foldable Tables',
+    relatedLinks: [
+      { href: '/blog/foldable-dining-table-small-hall-chennai', label: 'Foldable dining in a small hall' },
+    ],
   },
   'study-office-tables': {
     title: 'Study & Office Tables in Chennai — Work Desks & Computer Tables',
@@ -335,6 +342,7 @@ const categoryMeta = {
       { href: '/blog/sofa-cum-bed-with-storage-chennai-1bhk', label: 'Sofa cum bed with storage story' },
       { href: '/blog/kids-bunker-bed-two-children-one-room-chennai', label: 'Kids bunk for two children' },
       { href: '/blog/adult-metal-bunker-cot-pg-hostel-chennai', label: 'Adult bunker cot for PG' },
+      { href: '/blog/foldable-dining-table-small-hall-chennai', label: 'Foldable dining in a small hall' },
       { href: '/store-locator', label: 'Ambattur showroom' },
     ],
   },
