@@ -80,6 +80,7 @@ const categoryMeta = {
       'bunker bed, bunker beds, bunker cot, bunkar bed, bunk beds, bunk beds in Chennai, bunk beds near me, delta bunk bed, taman bunker cot, metal bunk bed',
     relatedLinks: [
       { href: '/products/category/space-saving-furniture', label: 'All space saving furniture' },
+      { href: '/blog/kids-bunker-bed-two-children-one-room-chennai', label: 'Kids bunk for two children' },
     ],
   },
   'futon-beds': {
@@ -330,6 +331,7 @@ const categoryMeta = {
       { href: '/products/category/folding-beds', label: 'Folding cots' },
       { href: '/blog/space-saving-furniture-1bhk-2bhk-chennai', label: '1BHK and 2BHK guide' },
       { href: '/blog/sofa-cum-bed-with-storage-chennai-1bhk', label: 'Sofa cum bed with storage story' },
+      { href: '/blog/kids-bunker-bed-two-children-one-room-chennai', label: 'Kids bunk for two children' },
       { href: '/store-locator', label: 'Ambattur showroom' },
     ],
   },
