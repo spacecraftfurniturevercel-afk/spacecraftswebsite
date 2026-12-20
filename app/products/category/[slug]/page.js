@@ -127,6 +127,7 @@ const categoryMeta = {
     relatedLinks: [
       { href: '/products/category/space-saving-furniture', label: 'All space saving furniture' },
       { href: '/blog/sofa-cum-bed-with-storage-chennai-1bhk', label: 'Sofa cum bed with storage story' },
+      { href: '/blog/sofa-cum-bed-guest-parents-visit-chennai', label: 'Guest bed when parents visit' },
     ],
   },
   'wooden-beds': {
@@ -343,6 +344,7 @@ const categoryMeta = {
       { href: '/blog/kids-bunker-bed-two-children-one-room-chennai', label: 'Kids bunk for two children' },
       { href: '/blog/adult-metal-bunker-cot-pg-hostel-chennai', label: 'Adult bunker cot for PG' },
       { href: '/blog/foldable-dining-table-small-hall-chennai', label: 'Foldable dining in a small hall' },
+      { href: '/blog/sofa-cum-bed-guest-parents-visit-chennai', label: 'Guest bed when parents visit' },
       { href: '/store-locator', label: 'Ambattur showroom' },
     ],
   },
