@@ -81,6 +81,7 @@ const categoryMeta = {
     relatedLinks: [
       { href: '/products/category/space-saving-furniture', label: 'All space saving furniture' },
       { href: '/blog/kids-bunker-bed-two-children-one-room-chennai', label: 'Kids bunk for two children' },
+      { href: '/blog/adult-metal-bunker-cot-pg-hostel-chennai', label: 'Adult bunker cot for PG' },
     ],
   },
   'futon-beds': {
@@ -105,6 +106,7 @@ const categoryMeta = {
     h1: 'Steel Cots & Metal Cots in Chennai',
     relatedLinks: [
       { href: '/blog/steel-cot-vs-wooden-bed-which-is-better-india', label: 'Steel cot vs wooden bed' },
+      { href: '/blog/adult-metal-bunker-cot-pg-hostel-chennai', label: 'Adult bunker cot for PG' },
       { href: '/products/category/wooden-beds', label: 'Wooden beds' },
     ],
   },
@@ -332,6 +334,7 @@ const categoryMeta = {
       { href: '/blog/space-saving-furniture-1bhk-2bhk-chennai', label: '1BHK and 2BHK guide' },
       { href: '/blog/sofa-cum-bed-with-storage-chennai-1bhk', label: 'Sofa cum bed with storage story' },
       { href: '/blog/kids-bunker-bed-two-children-one-room-chennai', label: 'Kids bunk for two children' },
+      { href: '/blog/adult-metal-bunker-cot-pg-hostel-chennai', label: 'Adult bunker cot for PG' },
       { href: '/store-locator', label: 'Ambattur showroom' },
     ],
   },
