@@ -123,6 +123,7 @@ const categoryMeta = {
       'sofa cum bed chennai, sofa cum bed in chennai, sofa cum bed shop near me, sofa cum bed near me, rio sofa bed, sofa bed Chennai',
     relatedLinks: [
       { href: '/products/category/space-saving-furniture', label: 'All space saving furniture' },
+      { href: '/blog/sofa-cum-bed-with-storage-chennai-1bhk', label: 'Sofa cum bed with storage story' },
     ],
   },
   'wooden-beds': {
@@ -328,6 +329,7 @@ const categoryMeta = {
       { href: '/products/category/bunk-beds', label: 'Bunker beds & bunks' },
       { href: '/products/category/folding-beds', label: 'Folding cots' },
       { href: '/blog/space-saving-furniture-1bhk-2bhk-chennai', label: '1BHK and 2BHK guide' },
+      { href: '/blog/sofa-cum-bed-with-storage-chennai-1bhk', label: 'Sofa cum bed with storage story' },
       { href: '/store-locator', label: 'Ambattur showroom' },
     ],
   },
