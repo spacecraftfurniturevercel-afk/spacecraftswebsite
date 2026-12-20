@@ -69,12 +69,12 @@ const SUB_CATEGORIES = [
 // SEO-friendly category descriptions
 const categoryMeta = {
   'bunk-beds': {
-    title: 'Bunker Bed & Bunker Cot in Chennai | From ₹16,999',
+    title: 'Bunker Cot & Bunker Bed | Adults, Kids, from ₹16,999',
     description:
-      'Bunker bed and bunker cot from ₹16,999. Metal bunk beds with rails for kids, hostels and adults. Space-saving. Try in Ambattur, Chennai or order pan-India.',
-    h1: 'Bunker Beds, Bunker Cots & Bunk Beds in Chennai',
+      'Bunker cot and bunker bed from ₹16,999 — metal rails for adults, PGs, hostels and kids. Climb it in Ambattur, Chennai or order pan-India.',
+    h1: 'Bunker Cots, Bunker Beds & Bunk Beds in Chennai',
     subtitle:
-      'Factory-direct metal bunk / bunker beds from Ambattur Industrial Estate. Check rails and height on the floor, or order pan-India.',
+      'Adult bunker cot and kids bunk from the Ambattur factory. Check rail height and ladder on the floor, or order pan-India.',
     ogImage: '/blogs/jf-9090-1.avif',
     keywords:
       'bunker bed, bunker beds, bunker cot, bunkar bed, bunk beds, bunk beds in Chennai, bunk beds near me, delta bunk bed, taman bunker cot, metal bunk bed',
@@ -100,10 +100,13 @@ const categoryMeta = {
     h1: 'Folding Beds'
   },
   'metal-cots': {
-    title: 'Steel Cots in Chennai | Metal Cots Factory Price',
+    title: 'Metal Cot in Chennai | Steel Cots, Factory Price',
     description:
-      'Steel cots and metal cots in Chennai for humid homes. Heavy-gauge frames, factory price, 12-month warranty. Try in Ambattur or order pan-India.',
-    h1: 'Steel Cots & Metal Cots in Chennai',
+      'Metal cot and steel cot in Chennai — single and double, heavy-gauge frames for humidity. Factory price, 12-month warranty. Sit on it in Ambattur or order pan-India.',
+    h1: 'Metal Cots & Steel Cots in Chennai',
+    subtitle:
+      'Metal cot for daily sleep in humid Chennai homes and PGs. Not a folding guest cot. Try the frame in Ambattur.',
+    keywords: 'metal cot, metal cots, steel cot, steel cots, single metal cot, metal cot Chennai',
     relatedLinks: [
       { href: '/blog/steel-cot-vs-wooden-bed-which-is-better-india', label: 'Steel cot vs wooden bed' },
       { href: '/blog/adult-metal-bunker-cot-pg-hostel-chennai', label: 'Adult bunker cot for PG' },
@@ -137,12 +140,17 @@ const categoryMeta = {
     h1: 'Wooden Beds'
   },
   'foldable-chairs': {
-    title: 'Foldable Chair for Study | Folding Study Chairs',
+    title: 'Foldable Chair for Study | Folding Chair for Study',
     description:
-      'Foldable chair for study and compact folding chairs. Zhang and other study chairs that fold for small rooms. Try in Ambattur, Chennai or order pan-India.',
-    h1: 'Foldable Chairs & Foldable Study Chairs',
+      'Foldable chair for study and folding chair for study tables — Zhang and other chairs that fold after homework. Fold them in Ambattur, Chennai or order pan-India.',
+    h1: 'Foldable Chair for Study — Folding Study Chairs',
+    subtitle:
+      'Foldable chair for study, folding study chair and compact folding chairs. Fold Zhang on the Ambattur floor before you buy.',
+    keywords:
+      'foldable chair for study, foldable study chair, folding chair for study, folding study chair, study chair foldable, Zhang foldable study chair',
     relatedLinks: [
-      { href: '/products/zhang-foldable-study-chair', label: 'Zhang foldable study chair' },
+      { href: '/products/zhang-foldable-study-chair', label: 'Zhang foldable chair for study' },
+      { href: '/blog/foldable-study-chair-small-rooms-chennai', label: 'Foldable study chair guide' },
       { href: '/products/category/space-saving-furniture', label: 'Space saving furniture' },
     ],
   },
@@ -167,10 +175,15 @@ const categoryMeta = {
     h1: 'Rocking Chairs'
   },
   'study-chair': {
-    title: 'Study Chairs',
-    description: 'Buy study chairs online — comfortable seating for students & kids. Ergonomic designs with back support. Affordable prices.',
-    h1: 'Study Chairs',
-    tagSlug: 'study-chairs'
+    title: 'Foldable Chair for Study | Study Chairs',
+    description:
+      'Study chairs and foldable chair for study. Zhang folding study chairs for hostels and small rooms. Try in Ambattur or order pan-India.',
+    h1: 'Study Chairs & Foldable Chair for Study',
+    tagSlug: 'study-chairs',
+    relatedLinks: [
+      { href: '/products/zhang-foldable-study-chair', label: 'Zhang foldable chair for study' },
+      { href: '/products/category/foldable-chairs', label: 'All foldable chairs' },
+    ],
   },
   'dining-tables': {
     title: 'Dining Tables',
@@ -271,9 +284,14 @@ const categoryMeta = {
     h1: 'TV Racks'
   },
   'study-chairs': {
-    title: 'Study Chairs',
-    description: 'Buy study chairs online — comfortable seating for students & study rooms. Ergonomic designs with back support.',
-    h1: 'Study Chairs'
+    title: 'Foldable Chair for Study | Folding Study Chairs',
+    description:
+      'Foldable chair for study and folding study chairs. Sit and fold Zhang in Ambattur, or order pan-India.',
+    h1: 'Study Chairs — Foldable Chair for Study',
+    relatedLinks: [
+      { href: '/products/zhang-foldable-study-chair', label: 'Zhang foldable chair for study' },
+      { href: '/products/category/foldable-chairs', label: 'All foldable chairs' },
+    ],
   },
   'study-tables': {
     title: 'Study Tables',
@@ -327,10 +345,10 @@ const categoryMeta = {
     h1: 'Wardrobe & Racks'
   },
   'space-saving-furniture': {
-    title: 'Space Saving Furniture Chennai | 1BHK & 2BHK',
+    title: 'Space Saving Furniture in Chennai | Factory Ambattur',
     description:
-      'Space saving furniture in Chennai for 1BHK and 2BHK — sofa cum beds, bunker beds, folding cots. Factory in Ambattur. Try on the floor or order pan-India.',
-    h1: 'Space Saving Furniture in Chennai — Made in Ambattur',
+      'Space saving furniture in Chennai — sofa cum beds, bunker cots, foldable chairs for study, folding dining. Made in Ambattur. Try on the floor or order pan-India.',
+    h1: 'Space Saving Furniture in Chennai — Factory in Ambattur',
     subtitle:
       'Factory-direct sofa cum beds, bunker beds, folding cots and compact dining. Custom sizes for 1BHK and 2BHK. Showroom in Ambattur Industrial Estate; delivery across India.',
     ogImage: '/blogs/nov/ss-1bhk-hero.jpg',
@@ -339,6 +357,7 @@ const categoryMeta = {
     relatedLinks: [
       { href: '/products/category/sofa-cum-beds', label: 'Sofa cum beds' },
       { href: '/products/category/bunk-beds', label: 'Bunker beds & bunks' },
+      { href: '/products/zhang-foldable-study-chair', label: 'Foldable chair for study' },
       { href: '/products/category/folding-beds', label: 'Folding cots' },
       { href: '/blog/space-saving-furniture-1bhk-2bhk-chennai', label: '1BHK and 2BHK guide' },
       { href: '/blog/sofa-cum-bed-with-storage-chennai-1bhk', label: 'Sofa cum bed with storage story' },
