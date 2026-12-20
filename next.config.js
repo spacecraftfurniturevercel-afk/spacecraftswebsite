@@ -159,8 +159,10 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   
-  // Image optimization — resized WebP/AVIF via Next/Vercel CDN (cuts Supabase egress)
+  // Hobby: Vercel Image Optimization is capped at 5,000 transformations/month.
+  // Serve originals so catalog/blog srcsets do not count against that quota.
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
@@ -173,11 +175,6 @@ const nextConfig = {
         port: ''
       }
     ],
-    formats: ['image/avif', 'image/webp'],
-    // Default quality keeps product photos sharp while reducing file size
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-    minimumCacheTTL: 60 * 60 * 24 * 30, // 30 days
   },
 
   // Compiler optimizations
