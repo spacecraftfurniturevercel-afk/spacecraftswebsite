@@ -44,7 +44,7 @@ export default function FranchiseClient() {
     ]
     const text = encodeURIComponent(lines.join('\n'))
     trackClickToWhatsapp()
-    window.open(`https://wa.me/919003003733?text=${text}`, '_blank', 'noopener,noreferrer')
+    window.open(`https://wa.me/919840222779?text=${text}`, '_blank', 'noopener,noreferrer')
   }
 
   const handleSubmit = async (e) => {
@@ -173,7 +173,7 @@ export default function FranchiseClient() {
             <div style={{ marginTop: 20, padding: '16px 20px', background: '#f9f9f9', border: '1px solid #eee', borderRadius: 12 }}>
               <p style={{ margin: 0, fontSize: 13, color: '#555', lineHeight: 1.5 }}>
                 <strong style={{ color: '#1a1a1a' }}>Questions? Call us:</strong><br />
-                <a href="tel:09003003733" style={{ color: '#e67e22', textDecoration: 'none', fontWeight: 600 }}>090030 03733</a>
+                <a href="tel:09840222779" style={{ color: '#e67e22', textDecoration: 'none', fontWeight: 600 }}>98402 22779</a>
               </p>
             </div>
           </div>

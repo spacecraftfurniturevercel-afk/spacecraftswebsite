@@ -88,7 +88,7 @@ export async function POST(request) {
   ${enquiryId ? `<p style="margin:0;font-size:13px;color:#888;">Reference: #${enquiryId}</p>` : ''}
 </td></tr>
 <tr><td style="background:#fafafa;padding:16px 32px;text-align:center;border-top:1px solid #eee;">
-  <p style="margin:0;font-size:12px;color:#999;">You can also reach us at <a href="tel:09003003733" style="color:#666;">090030 03733</a></p>
+  <p style="margin:0;font-size:12px;color:#999;">You can also reach us at <a href="tel:09840222779" style="color:#666;">98402 22779</a></p>
 </td></tr>
 </table>
 </td></tr></table></body></html>`

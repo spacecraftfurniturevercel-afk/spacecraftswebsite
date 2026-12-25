@@ -58,7 +58,7 @@ export async function POST(request) {
   } catch (err) {
     console.error('[api/chat]', err)
     return NextResponse.json(
-      { error: 'Something went wrong. Please try again or call 09003003733.' },
+      { error: 'Something went wrong. Please try again or call 09840222779.' },
       { status: 500 }
     )
   }

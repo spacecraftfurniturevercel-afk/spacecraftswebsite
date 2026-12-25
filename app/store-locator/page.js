@@ -231,7 +231,6 @@ export default function StoreLocator() {
               <h3>Contact Info</h3>
               <p>
                 <strong>Phone:</strong>{' '}
-                <a href="tel:09003003733">090030 03733</a> /{' '}
                 <a href="tel:09840222779">98402 22779</a>
               </p>
               <p>

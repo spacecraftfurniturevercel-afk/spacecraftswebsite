@@ -48,7 +48,7 @@ export default function TermsPage() {
         },
         {
           title: '6. Cancellations',
-          body: `- Orders may be cancelled before they are dispatched. Contact us immediately at spacecraftsdigital@gmail.com or +91 90030 03733.
+          body: `- Orders may be cancelled before they are dispatched. Contact us immediately at spacecraftsdigital@gmail.com or +91 98402 22779.
           - Once an order is shipped, cancellation is not possible. You may initiate a return after delivery.`
         },
         {
@@ -74,7 +74,7 @@ export default function TermsPage() {
           Spacecrafts Furniture
           94A/1, 3rd Main Rd, Old Ambattur, Attipattu, Ambattur Industrial Estate, Chennai, Tamil Nadu 600058
           Email: spacecraftsdigital@gmail.com
-          Phone: 090030 03733 / 98402 22779`
+          Phone: 98402 22779`
         },
       ].map((section) => (
         <section key={section.title} style={{ marginBottom: 36 }}>
@@ -96,8 +96,8 @@ export default function TermsPage() {
             spacecraftsdigital@gmail.com
           </a>{' '}
           or WhatsApp us at{' '}
-          <a href="https://wa.me/919003003733" target="_blank" rel="noopener noreferrer" style={{ color: '#1a1a1a', fontWeight: 600 }}>
-            +91 90030 03733
+          <a href="https://wa.me/919840222779" target="_blank" rel="noopener noreferrer" style={{ color: '#1a1a1a', fontWeight: 600 }}>
+            +91 98402 22779
           </a>
         </p>
       </div>

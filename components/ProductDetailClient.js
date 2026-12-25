@@ -1239,8 +1239,6 @@ export default function ProductDetailClient({
                     <div className="store-hours">Mon–Fri 9:30 AM – 9:30 PM · Sat–Sun 10 AM – 10 PM</div>
                     <div className="store-phone">
                       <span>Call:</span>
-                      <a href="tel:09003003733">090030 03733</a>
-                      <span style={{margin:'0 4px'}}>/</span>
                       <a href="tel:09840222779">98402 22779</a>
                     </div>
                     <a
@@ -1280,7 +1278,7 @@ export default function ProductDetailClient({
                 !hasDimensions ? (
                   <>
                     <a
-                      href="https://wa.me/919003003733"
+                      href="https://wa.me/919840222779"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn-primary btn-large"
@@ -1293,7 +1291,7 @@ export default function ProductDetailClient({
                       WhatsApp for Price
                     </a>
                     <a
-                      href="tel:09003003733"
+                      href="tel:09840222779"
                       className="btn-secondary btn-large"
                       style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none', justifyContent: 'center' }}
                     >

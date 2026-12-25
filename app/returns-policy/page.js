@@ -19,7 +19,7 @@ const sections = [
   {
     title: 'How to Request a Return',
     items: [
-      'Contact us at spacecraftsdigital@gmail.com or call 090030 03733 within 7 days of delivery.',
+      'Contact us at spacecraftsdigital@gmail.com or call 98402 22779 within 7 days of delivery.',
       'Provide your order number, photos of the issue, and a brief description.',
       'Our team will review your request and respond within 24–48 hours.',
       'If approved, we will arrange pickup at no extra cost for defective/damaged items.',

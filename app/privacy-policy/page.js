@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
           Spacecrafts Furniture
           94A/1, 3rd Main Rd, Old Ambattur, Attipattu, Ambattur Industrial Estate, Chennai, Tamil Nadu 600058
           Email: spacecraftsdigital@gmail.com
-          Phone: 090030 03733 / 98402 22779
+          Phone: 98402 22779
           Website: www.spacecraftsfurniture.in`
         },
       ].map((section) => (
@@ -103,8 +103,8 @@ export default function PrivacyPolicyPage() {
             spacecraftsdigital@gmail.com
           </a>{' '}
           or WhatsApp us at{' '}
-          <a href="https://wa.me/919003003733" target="_blank" rel="noopener noreferrer" style={{ color: '#1a1a1a', fontWeight: 600 }}>
-            +91 90030 03733
+          <a href="https://wa.me/919840222779" target="_blank" rel="noopener noreferrer" style={{ color: '#1a1a1a', fontWeight: 600 }}>
+            +91 98402 22779
           </a>
         </p>
       </div>

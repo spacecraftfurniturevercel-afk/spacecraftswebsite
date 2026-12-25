@@ -95,7 +95,7 @@ export default function CareersPage() {
             Email Your CV
           </a>
           <a
-            href="https://wa.me/919003003733?text=Hi, I'm interested in career opportunities at Spacecrafts Furniture."
+            href="https://wa.me/919840222779?text=Hi, I'm interested in career opportunities at Spacecrafts Furniture."
             target="_blank"
             rel="noopener noreferrer"
             style={{

@@ -28,10 +28,6 @@ export default function TopNavigationBar() {
             <a href={`tel:${COMPANY.phoneTel}`} className={styles.phone_link} aria-label="Call Ambattur store">
               {COMPANY.phonePrimaryDisplay}
             </a>
-            <span className={styles.phone_sep}> / </span>
-            <a href={`tel:${COMPANY.phoneTelSecondary}`} className={styles.phone_link} aria-label="Call Ambattur store second line">
-              {COMPANY.phoneSecondaryDisplay}
-            </a>
           </div>
 
         </div>

@@ -255,7 +255,7 @@ export default function About() {
             'contactPoint': {
               '@type': 'ContactPoint',
               'contactType': 'Customer Service',
-              'telephone': '+919003003733',
+              'telephone': '+919840222779',
               'email': 'spacecraftsdigital@gmail.com'
             },
             'sameAs': [

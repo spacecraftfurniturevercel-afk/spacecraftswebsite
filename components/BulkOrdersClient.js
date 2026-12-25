@@ -40,7 +40,7 @@ export default function BulkOrdersClient() {
     ]
     const text = encodeURIComponent(lines.join('\n'))
     trackClickToWhatsapp()
-    window.open(`https://wa.me/919003003733?text=${text}`, '_blank', 'noopener,noreferrer')
+    window.open(`https://wa.me/919840222779?text=${text}`, '_blank', 'noopener,noreferrer')
   }
 
   const handleSubmit = async (e) => {
@@ -138,7 +138,6 @@ export default function BulkOrdersClient() {
             <div style={{ marginTop: 32, padding: '16px 20px', background: '#fef3e2', border: '1px solid #fde68a', borderRadius: 10 }}>
               <p style={{ margin: 0, fontSize: 13, color: '#92400e', lineHeight: 1.5 }}>
                 <strong>Prefer to call?</strong><br />
-                <a href="tel:09003003733" style={{ color: '#92400e', textDecoration: 'none', fontWeight: 600 }}>090030 03733</a> &nbsp;/&nbsp;
                 <a href="tel:09840222779" style={{ color: '#92400e', textDecoration: 'none', fontWeight: 600 }}>98402 22779</a>
               </p>
             </div>

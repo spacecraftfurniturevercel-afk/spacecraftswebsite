@@ -21,7 +21,7 @@ export const metadata = {
     absolute: 'Furniture Store in Chennai | Sofas, Beds & Showroom Ambattur',
   },
   description:
-    'Best furniture store in Chennai for sofas, bunk beds, metal cots and space-saving furniture. Visit our 8,000 sq. ft. Ambattur showroom or shop online. Call 90030 03733. Pan-India delivery.',
+    'Best furniture store in Chennai for sofas, bunk beds, metal cots and space-saving furniture. Visit our 8,000 sq. ft. Ambattur showroom or shop online. Call 98402 22779. Pan-India delivery.',
   keywords:
     'furniture store Chennai, best furniture store Chennai, furniture shop Chennai, furniture showroom Chennai, buy furniture in Chennai, furniture store near me Chennai, furniture shop Ambattur, bunk beds Chennai, sofa cum bed Chennai, metal cots Chennai, space saving furniture Chennai, Spacecrafts Furniture',
   openGraph: {
@@ -80,7 +80,7 @@ export default async function Home() {
       'https://www.spacecraftsfurniture.in/aboutus/exterior2.webp',
       'https://www.spacecraftsfurniture.in/aboutus/inner1.webp'
     ],
-    telephone: '+919003003733',
+    telephone: '+919840222779',
     email: 'spacecraftsdigital@gmail.com',
     address: {
       '@type': 'PostalAddress',
@@ -147,7 +147,7 @@ export default async function Home() {
         name: 'Does Spacecrafts Furniture deliver across Chennai?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. We deliver across Chennai and pan-India from our Ambattur facility. Confirm your pin code at checkout or call 090030 03733.',
+          text: 'Yes. We deliver across Chennai and pan-India from our Ambattur facility. Confirm your pin code at checkout or call 98402 22779.',
         },
       },
       {

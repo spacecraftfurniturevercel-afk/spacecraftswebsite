@@ -83,7 +83,7 @@ export default function FAQ() {
           <p style={{ fontSize: 15, color: '#555', margin: '0 0 20px' }}>Our team is ready to help. Reach out and we will get back to you within 24 hours.</p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/contact" style={{ display: 'inline-block', padding: '12px 32px', background: '#1a1a1a', color: '#fff', borderRadius: 8, textDecoration: 'none', fontWeight: 600, fontSize: 14 }}>Contact Us</Link>
-            <a href="tel:09003003733" style={{ display: 'inline-block', padding: '12px 32px', background: '#fff', color: '#1a1a1a', borderRadius: 8, textDecoration: 'none', fontWeight: 600, fontSize: 14, border: '1.5px solid #1a1a1a' }}>Call: 090030 03733</a>
+            <a href="tel:09840222779" style={{ display: 'inline-block', padding: '12px 32px', background: '#fff', color: '#1a1a1a', borderRadius: 8, textDecoration: 'none', fontWeight: 600, fontSize: 14, border: '1.5px solid #1a1a1a' }}>Call: 98402 22779</a>
           </div>
         </div>
       </div>

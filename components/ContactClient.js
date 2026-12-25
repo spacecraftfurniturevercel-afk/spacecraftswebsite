@@ -261,7 +261,7 @@ export default function ContactClient() {
             </div>
             <div className={styles.faqItem}>
               <h4>How can I schedule a consultation?</h4>
-              <p>You can call us at 090030 03733 or 98402 22779, email us, or visit our showroom directly. Our design consultants are available to help you plan your furniture needs.</p>
+              <p>You can call us at 98402 22779, email us, or visit our showroom directly. Our design consultants are available to help you plan your furniture needs.</p>
             </div>
           </div>
         </section>
@@ -280,7 +280,7 @@ export default function ContactClient() {
             'mainEntity': {
               '@type': 'LocalBusiness',
               'name': 'Spacecrafts Furniture',
-              'telephone': '+919003003733',
+              'telephone': '+919840222779',
               'email': 'spacecraftsdigital@gmail.com',
               'address': {
                 '@type': 'PostalAddress',

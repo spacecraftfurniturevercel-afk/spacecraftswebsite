@@ -73,7 +73,7 @@ export default function ModernFooter() {
                 </svg>
               </a>
 
-              <a href="https://wa.me/919003003733" target="_blank" rel="noopener noreferrer"
+              <a href="https://wa.me/919840222779" target="_blank" rel="noopener noreferrer"
                 style={{ 
                   width: '40px', 
                   height: '40px', 
@@ -193,8 +193,8 @@ export default function ModernFooter() {
             {/* Contact Info */}
             <div style={{ marginTop: '20px' }}>
               <p style={{ fontSize: '13px', color: '#ccc' }}>
-                📞 <a href="tel:+919003003733" style={{ color: '#ccc', textDecoration: 'none' }}>
-                  090030 03733 / 98402 22779
+                📞 <a href="tel:+919840222779" style={{ color: '#ccc', textDecoration: 'none' }}>
+                  98402 22779
                 </a>
               </p>
             </div>

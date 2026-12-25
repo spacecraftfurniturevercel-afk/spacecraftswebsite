@@ -6,7 +6,7 @@ export default function MaintenanceBanner() {
       <div className="maintenance-inner">
         <span className="maintenance-text">
           🚧 Website Under Testing — We&apos;re setting things up! For orders, call us at{' '}
-          <a href="tel:+919003003733" className="maintenance-phone">090030 03733</a>
+          <a href="tel:+919840222779" className="maintenance-phone">98402 22779</a>
           {' '}or visit our{' '}
           <a href="/store-locator" className="maintenance-link">Ambattur showroom</a>
         </span>
